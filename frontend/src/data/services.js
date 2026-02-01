@@ -30,5 +30,5 @@ export const services = [
     title: "Security Basics",
     desc: "Secure-by-default practices: validation, auth planning, safer APIs.",
     Icon: Shield,
-  },
+  }
 ];
